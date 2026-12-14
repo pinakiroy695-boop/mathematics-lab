@@ -1,0 +1,331 @@
+/* Class 7 laboratory surfaces — same design language as the rest of the lab. */
+
+.c7-lab {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.c7-lab-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0.035), transparent);
+}
+
+.c7-lab-head h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.c7-lab-head p {
+  margin: 3px 0 0;
+  color: var(--ink-2);
+  font-size: 0.82rem;
+  max-width: 70ch;
+}
+
+.c7-lab-body {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.c7-lab-body.with-controls {
+  grid-template-columns: minmax(0, 1.55fr) minmax(220px, 0.75fr);
+}
+
+.c7-stage {
+  padding: 16px 18px;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.c7-controls {
+  padding: 16px 18px;
+  border-left: 1px solid var(--line);
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.c7-stage svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.c7-range {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--ink-2);
+  margin-bottom: 12px;
+}
+
+.c7-range > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.c7-range strong {
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.c7-range input[type='range'] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.c7-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--ink-2);
+  margin-bottom: 10px;
+}
+
+.c7-field input,
+.c7-field select {
+  font: inherit;
+  font-size: 0.86rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  padding: 6px 8px;
+  width: 100%;
+}
+
+.c7-field input:focus-visible,
+.c7-field select:focus-visible,
+.c7-choice button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.c7-choice {
+  margin-bottom: 10px;
+}
+
+.c7-choice-label {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ink-2);
+  margin-bottom: 4px;
+}
+
+.c7-choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.c7-choice-row button {
+  font: inherit;
+  font-size: 0.78rem;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  cursor: pointer;
+  transition: background 160ms var(--ease), color 160ms var(--ease), border-color 160ms var(--ease);
+}
+
+.c7-choice-row button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.c7-readout {
+  display: grid;
+  gap: 1px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.c7-readout-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.c7-readout-value {
+  font-family: var(--mono);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.c7-readout-hint {
+  font-size: 0.74rem;
+  color: var(--ink-2);
+}
+
+.c7-steps {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.c7-steps > div {
+  font-size: 0.8rem;
+  color: var(--ink-2);
+  padding: 6px 9px;
+  border-left: 2px solid var(--line-strong);
+}
+
+.c7-note {
+  font-size: 0.78rem;
+  color: var(--ink-2);
+  margin: 10px 0 0;
+}
+
+.c7-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+}
+
+.c7-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.c7-table caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 0.74rem;
+  color: var(--ink-2);
+  padding-bottom: 6px;
+}
+
+.c7-table th,
+.c7-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 5px 7px;
+  text-align: left;
+}
+
+.c7-table th {
+  color: var(--ink-2);
+  font-weight: 500;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.c7-table td {
+  font-family: var(--mono);
+  color: var(--ink);
+}
+
+.c7-verdict {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink-2);
+}
+
+.c7-verdict.yes {
+  background: var(--success-wash);
+  border-color: rgba(64, 64, 64, 0.3);
+  color: var(--success);
+}
+
+.c7-verdict.no {
+  background: var(--danger-wash);
+  border-color: rgba(128, 128, 128, 0.3);
+  color: var(--danger);
+}
+
+.c7-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.c7-toolbar button {
+  font: inherit;
+  font-size: 0.76rem;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.c7-toolbar button.active {
+  background: var(--accent-wash);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.c7-toolbar button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.c7-label {
+  font-size: 0.74rem;
+  color: var(--ink-2);
+}
+
+.c7-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.c7-chip-row span {
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent-wash);
+  color: var(--accent-deep);
+}
+
+.c7-big {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.c7-mono {
+  font-family: var(--mono);
+}
+
+@media (max-width: 900px) {
+  .c7-lab-body.with-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .c7-controls {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}

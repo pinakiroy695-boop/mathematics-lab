@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.vite/
+
+# logs
+*.log
+
+# env / local
+*.local
+env.txt
+
+# typescript build info
+*.tsbuildinfo
+
+# os
+.DS_Store
+
+# tooling / vendored skills (not part of the app)
+.claude/
+.freebuff/
+.cloud-attachments/
+claude-add-sound-skill-main/
+motion-graphics-skills-main/
+remotion/
+promotional assests/
+
+# marketing and video deliverables (kept out of the app repo)
+marketing/
+video/
+
+# misc
+package.json.new
+calc-test.log
+" instructions">
+Comprehensive ignore for the app repo

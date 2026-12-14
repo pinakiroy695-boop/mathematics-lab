@@ -1,0 +1,45 @@
+{
+  "name": "mathematics-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Class 8 interactive mathematics learning platform",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.1.0",
+    "@fontsource-variable/newsreader": "^5.1.0",
+    "katex": "^0.16.11",
+    "konva": "^9.3.22",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-konva": "^18.2.16"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.0",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/react": "^16.0.1",
+    "@types/katex": "^0.16.7",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "browserify": "^17.0.1",
+    "canvas": "^2.11.2",
+    "jsdom": "^25.0.1",
+    "node-gyp": "^13.1.0",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  },
+  "allowScripts": {
+    "0": "canvas@2.11.2",
+    "canvas@2.11.2": true,
+    "esbuild@0.21.5": true
+  }
+}

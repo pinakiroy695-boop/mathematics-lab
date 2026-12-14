@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "skills": {
+    "edu-analytic-geometry": {
+      "source": "wy51ai/edulab",
+      "commit": "805fdc5dd6bdf942290a7791924bf0ee08f26632",
+      "sourceType": "github",
+      "skillPath": "skills/edu-analytic-geometry/SKILL.md",
+      "computedHash": "b135709c6d6dc51eaf782faccc2e38d9b0765a004e09a084e3a02d94d026e122",
+      "installMode": "copy"
+    },
+    "konva": {
+      "source": "TerminalSkills/skills",
+      "commit": "42289059901710441bfa8081c08c3a9f36b93f9c",
+      "sourceType": "github",
+      "skillPath": "skills/konva/SKILL.md",
+      "computedHash": "09642eb1c4abe028c4098dc1349e9a7efbd56d6215c6d12ae6dc49462be5b89e",
+      "installMode": "copy"
+    }
+  }
+}

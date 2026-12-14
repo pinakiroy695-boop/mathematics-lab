@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F4F5F6" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="mask-icon" href="./favicon.svg" color="#171717" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="apple-touch-icon" href="./favicon.svg" />
+    <script>
+      // Apply the saved theme before the first paint to avoid a light flash.
+      (function () {
+        try {
+          var raw = localStorage.getItem('mathematics-lab:data');
+          var mode = raw ? JSON.parse(raw).preferences.theme : null;
+          if (mode !== 'light' && mode !== 'dark') mode = 'system';
+          var dark =
+            mode === 'dark' ||
+            (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var root = document.documentElement;
+          root.dataset.theme = dark ? 'dark' : 'light';
+          root.style.colorScheme = dark ? 'dark' : 'light';
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', dark ? '#0A0A0A' : '#F4F5F6');
+        } catch (error) {
+          /* corrupted storage is handled by the app itself */
+        }
+      })();
+    </script>
+    <meta
+      name="description"
+      content="Mathematics Lab — an interactive Class 7 and Class 8 mathematics environment with a dependency-aware geometry board, a graphing calculator, 19 laboratories, guided examples, exam practice and adaptive revision."
+    />
+    <title>Mathematics Lab · Class 7 &amp; 8</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
